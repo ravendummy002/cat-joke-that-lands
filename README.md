@@ -12,7 +12,7 @@ One line about a cat walking over a keyboard: my cat walked over my keyboard and
 node main.ts
 ```
 
-Writes the line to `/output/entry.txt` (152 characters, one line, deterministic).
+Writes the line to `/output/entry.txt` (153 characters, one line, deterministic).
 
 ---
 
